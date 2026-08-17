@@ -1,0 +1,502 @@
+/*====================================================*
+FEE STRUCTURE
+====================================================*/
+
+.fee-structure-section {
+
+    width: 100%;
+
+    padding:
+        65px 0 80px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+FEE STRUCTURE CONTAINER
+====================================================*/
+
+.fee-structure-container {
+
+    width: 100%;
+
+    max-width: 1180px;
+
+    margin: 0 auto;
+
+    padding:
+        0 15px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    column-gap: 12px;
+
+    align-items: start;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+TABLE WRAPPER
+====================================================*/
+
+.fee-table-wrapper {
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+
+
+/*====================================================*
+TABLE TITLE
+====================================================*/
+
+.fee-table-title {
+
+    margin:
+        0 0 16px;
+
+    color: #d52227;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 30px;
+
+    font-weight: 600;
+
+    line-height: 1.15;
+
+    text-transform: uppercase;
+
+    white-space: nowrap;
+
+}
+
+
+
+/*====================================================*
+TABLE BOX
+====================================================*/
+
+.fee-table-box {
+
+    width: 100%;
+
+    background: #292929;
+
+    border:
+        1px solid #008dcc;
+
+    box-shadow:
+        8px 10px 14px rgba(0, 0, 0, 0.38);
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+TABLE
+====================================================*/
+
+.fee-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+
+    background: #292929;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+}
+
+
+
+/*====================================================*
+TABLE HEADER
+====================================================*/
+
+.fee-table thead th {
+
+    height: 43px;
+
+    padding:
+        8px 9px;
+
+    color: #008dcc;
+
+    background: #292929;
+
+    border:
+        2px solid #008dcc;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    text-align: left;
+
+    white-space: nowrap;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+TABLE BODY
+====================================================*/
+
+.fee-table tbody td {
+
+    height: 43px;
+
+    padding:
+        7px 9px;
+
+    color: #008dcc;
+
+    background: #292929;
+
+    border:
+        2px solid #008dcc;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    line-height: 1.2;
+
+    text-align: left;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+COLUMN WIDTH
+====================================================*/
+
+.fee-table th:nth-child(1),
+.fee-table td:nth-child(1) {
+
+    width: 12%;
+
+}
+
+
+.fee-table th:nth-child(2),
+.fee-table td:nth-child(2) {
+
+    width: 22%;
+
+}
+
+
+.fee-table th:nth-child(3),
+.fee-table td:nth-child(3) {
+
+    width: 38%;
+
+}
+
+
+.fee-table th:nth-child(4),
+.fee-table td:nth-child(4) {
+
+    width: 28%;
+
+}
+
+
+
+/*====================================================*
+RIGHT ALIGN FEES
+====================================================*/
+
+.fee-table th:nth-child(4),
+.fee-table td:nth-child(4) {
+
+    text-align: right;
+
+}
+
+
+
+/*====================================================*
+HOVER
+====================================================*/
+
+.fee-table tbody tr {
+
+    transition:
+        background 0.25s ease;
+
+}
+
+
+.fee-table tbody tr:hover td {
+
+    background: #333333;
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .fee-structure-section {
+
+        padding:
+            55px 0 70px;
+
+    }
+
+
+    .fee-structure-container {
+
+        padding:
+            0 25px;
+
+        column-gap: 18px;
+
+    }
+
+
+    .fee-table-title {
+
+        font-size: 25px;
+
+    }
+
+
+    .fee-table thead th {
+
+        font-size: 13px;
+
+        padding:
+            8px 7px;
+
+    }
+
+
+    .fee-table tbody td {
+
+        font-size: 12px;
+
+        padding:
+            7px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+TABLET / SMALL LAPTOP
+====================================================*/
+
+@media (max-width: 900px) {
+
+    .fee-structure-container {
+
+        grid-template-columns:
+            1fr;
+
+        row-gap: 55px;
+
+    }
+
+
+    .fee-table-title {
+
+        font-size: 27px;
+
+    }
+
+
+    .fee-table thead th {
+
+        font-size: 14px;
+
+    }
+
+
+    .fee-table tbody td {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .fee-structure-section {
+
+        padding:
+            45px 0 60px;
+
+    }
+
+
+    .fee-structure-container {
+
+        padding:
+            0 18px;
+
+        row-gap: 45px;
+
+    }
+
+
+    .fee-table-title {
+
+        margin-bottom:
+            14px;
+
+        font-size: 22px;
+
+        line-height: 1.25;
+
+    }
+
+
+    .fee-table-box {
+
+        overflow-x: auto;
+
+        box-shadow:
+            5px 7px 12px rgba(0, 0, 0, 0.30);
+
+    }
+
+
+    .fee-table {
+
+        min-width:
+            650px;
+
+    }
+
+
+    .fee-table thead th {
+
+        height: 42px;
+
+        font-size: 13px;
+
+    }
+
+
+    .fee-table tbody td {
+
+        height: 42px;
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .fee-structure-section {
+
+        padding:
+            40px 0 50px;
+
+    }
+
+
+    .fee-structure-container {
+
+        padding:
+            0 12px;
+
+        row-gap: 38px;
+
+    }
+
+
+    .fee-table-title {
+
+        font-size: 19px;
+
+    }
+
+
+    .fee-table {
+
+        min-width:
+            620px;
+
+    }
+
+
+    .fee-table thead th {
+
+        font-size: 12px;
+
+        padding:
+            7px 6px;
+
+    }
+
+
+    .fee-table tbody td {
+
+        font-size: 11px;
+
+        padding:
+            7px 6px;
+
+    }
+
+}

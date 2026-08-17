@@ -1,0 +1,760 @@
+/*====================================================*
+NOTICE GRID
+====================================================*/
+
+.notice-grid {
+
+    width: 100%;
+
+    padding:
+        115px 0 70px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+NOTICE GRID CONTAINER
+====================================================*/
+
+.notice-grid-container {
+
+    width: 100%;
+
+    max-width: 1170px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    column-gap: 28px;
+
+    row-gap: 34px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+NOTICE CARD
+====================================================*/
+
+.notice-card {
+
+    width: 100%;
+
+    min-height: 290px;
+
+    padding:
+        45px 18px 35px;
+
+    display: grid;
+
+    grid-template-columns:
+        78px minmax(0, 1fr);
+
+    column-gap: 0;
+
+    background: #eeeeee;
+
+    border:
+        1px solid transparent;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+
+/*====================================================*
+NOTICE CARD HOVER
+====================================================*/
+
+.notice-card:hover {
+
+    border-color: #d91f26;
+
+    box-shadow:
+        0 10px 15px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+/*====================================================*
+NOTICE DATE
+====================================================*/
+
+.notice-date {
+
+    position: relative;
+
+    width: 78px;
+
+    padding-right: 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+SMALL VERTICAL LINE
+====================================================*/
+
+.notice-date::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    right: 0;
+
+    width: 1px;
+
+    height: 55px;
+
+    background: #999999;
+
+}
+
+
+
+/*====================================================*
+NOTICE DAY
+====================================================*/
+
+.notice-day {
+
+    color: #d91f26;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 39px;
+
+    font-weight: 400;
+
+    line-height: 0.95;
+
+    transition:
+        color 0.3s ease;
+
+}
+
+
+
+/*====================================================*
+NOTICE MONTH
+====================================================*/
+
+.notice-month {
+
+    margin-top: 5px;
+
+    color: #d91f26;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    transition:
+        color 0.3s ease;
+
+}
+
+
+
+/*====================================================*
+NOTICE CONTENT
+====================================================*/
+
+.notice-content {
+
+    min-width: 0;
+
+    padding-left: 18px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+NOTICE TITLE
+====================================================*/
+
+.notice-content h3 {
+
+    margin:
+        0 0 13px;
+
+    color: #111111;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    line-height: 1.25;
+
+    transition:
+        color 0.3s ease;
+
+}
+
+
+
+/*====================================================*
+NOTICE TITLE HOVER
+====================================================*/
+
+.notice-card:hover .notice-content h3 {
+
+    color: #d91f26;
+
+}
+
+
+
+/*====================================================*
+NOTICE TEXT
+====================================================*/
+
+.notice-content p {
+
+    margin:
+        0 0 18px;
+
+    color: #777777;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+}
+
+
+
+/*====================================================*
+NOTICE INFORMATION
+====================================================*/
+
+.notice-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+
+/*====================================================*
+NOTICE INFO ITEM
+====================================================*/
+
+.notice-info-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #aaaaaa;
+
+    font-family:
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    line-height: 1.3;
+
+}
+
+
+
+/*====================================================*
+NOTICE ICON
+====================================================*/
+
+.notice-info-item i {
+
+    width: 14px;
+
+    color: #aaaaaa;
+
+    font-size: 15px;
+
+    text-align: center;
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .notice-grid {
+
+        padding:
+            90px 30px 65px;
+
+    }
+
+
+    .notice-grid-container {
+
+        max-width: 100%;
+
+        column-gap: 25px;
+
+        row-gap: 30px;
+
+    }
+
+
+    .notice-card {
+
+        min-height: 285px;
+
+        padding:
+            40px 18px 30px;
+
+        grid-template-columns:
+            70px minmax(0, 1fr);
+
+    }
+
+
+    .notice-date {
+
+        width: 70px;
+
+        padding-right: 15px;
+
+    }
+
+
+    /* SMALL VERTICAL LINE */
+
+    .notice-date::after {
+
+        height: 54px;
+
+    }
+
+
+    .notice-day {
+
+        font-size: 35px;
+
+    }
+
+
+    .notice-month {
+
+        font-size: 13px;
+
+    }
+
+
+    .notice-content {
+
+        padding-left: 15px;
+
+    }
+
+
+    .notice-content h3 {
+
+        font-size: 15px;
+
+    }
+
+
+    .notice-content p {
+
+        font-size: 13px;
+
+        line-height: 1.75;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .notice-grid {
+
+        padding:
+            60px 20px 60px;
+
+    }
+
+
+    .notice-grid-container {
+
+        grid-template-columns:
+            1fr;
+
+        column-gap: 0;
+
+        row-gap: 25px;
+
+    }
+
+
+    .notice-card {
+
+        min-height: 250px;
+
+        padding:
+            35px 20px 30px;
+
+        grid-template-columns:
+            75px minmax(0, 1fr);
+
+    }
+
+
+    .notice-date {
+
+        width: 75px;
+
+        padding-right: 15px;
+
+    }
+
+
+    /* SMALL VERTICAL LINE */
+
+    .notice-date::after {
+
+        top: 0;
+
+        height: 52px;
+
+    }
+
+
+    .notice-day {
+
+        font-size: 36px;
+
+    }
+
+
+    .notice-month {
+
+        font-size: 14px;
+
+    }
+
+
+    .notice-content {
+
+        padding-left: 18px;
+
+    }
+
+
+    .notice-content h3 {
+
+        font-size: 16px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .notice-content p {
+
+        font-size: 13px;
+
+        line-height: 1.7;
+
+    }
+
+
+    .notice-info-item {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .notice-grid {
+
+        padding:
+            45px 16px 50px;
+
+    }
+
+
+    .notice-grid-container {
+
+        row-gap: 20px;
+
+    }
+
+
+    .notice-card {
+
+        min-height: 235px;
+
+        padding:
+            30px 15px 25px;
+
+        grid-template-columns:
+            65px minmax(0, 1fr);
+
+    }
+
+
+    .notice-date {
+
+        width: 65px;
+
+        padding-right: 12px;
+
+    }
+
+
+    /* SMALL VERTICAL LINE */
+
+    .notice-date::after {
+
+        top: 0;
+
+        height: 48px;
+
+    }
+
+
+    .notice-day {
+
+        font-size: 32px;
+
+    }
+
+
+    .notice-month {
+
+        font-size: 13px;
+
+    }
+
+
+    .notice-content {
+
+        padding-left: 14px;
+
+    }
+
+
+    .notice-content h3 {
+
+        font-size: 14px;
+
+        line-height: 1.3;
+
+    }
+
+
+    .notice-content p {
+
+        font-size: 12px;
+
+        line-height: 1.65;
+
+        margin-bottom: 15px;
+
+    }
+
+
+    .notice-info {
+
+        gap: 11px;
+
+    }
+
+
+    .notice-info-item {
+
+        font-size: 11px;
+
+        gap: 7px;
+
+    }
+
+
+    .notice-info-item i {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .notice-grid {
+
+        padding:
+            40px 14px 45px;
+
+    }
+
+
+    .notice-card {
+
+        min-height: 225px;
+
+        padding:
+            25px 12px;
+
+        grid-template-columns:
+            58px minmax(0, 1fr);
+
+    }
+
+
+    .notice-date {
+
+        width: 58px;
+
+        padding-right: 10px;
+
+    }
+
+
+    /* SMALL VERTICAL LINE */
+
+    .notice-date::after {
+
+        top: 0;
+
+        height: 45px;
+
+    }
+
+
+    .notice-day {
+
+        font-size: 29px;
+
+    }
+
+
+    .notice-month {
+
+        font-size: 12px;
+
+    }
+
+
+    .notice-content {
+
+        padding-left: 12px;
+
+    }
+
+
+    .notice-content h3 {
+
+        font-size: 13px;
+
+    }
+
+
+    .notice-content p {
+
+        font-size: 11px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .notice-info-item {
+
+        font-size: 10px;
+
+    }
+
+}

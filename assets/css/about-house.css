@@ -1,0 +1,669 @@
+/*====================================================*
+ABOUT HOUSE SYSTEM
+====================================================*/
+
+.about-house-system {
+
+    width: 100%;
+
+    padding:
+        15px 0 40px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+MAIN CONTAINER
+====================================================*/
+
+.about-house-system-container {
+
+    width: 100%;
+
+    max-width: 1170px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+HEADING
+====================================================*/
+
+.about-house-heading {
+
+    width: 100%;
+
+    margin-bottom: 36px;
+
+    text-align: center;
+
+}
+
+
+
+.about-house-heading h2 {
+
+    margin: 0;
+
+    color: #d51f26;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+
+/*====================================================*
+INTRODUCTION
+====================================================*/
+
+.about-house-introduction {
+
+    width: 100%;
+
+    margin-bottom: 24px;
+
+}
+
+
+
+.about-house-introduction p {
+
+    margin: 0;
+
+    color: #111111;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+
+}
+
+
+
+/*====================================================*
+HOUSE DUTIES
+====================================================*/
+
+.about-house-duties {
+
+    width: 100%;
+
+}
+
+
+
+.about-house-duties ol {
+
+    margin:
+        0 0 0 25px;
+
+    padding-left: 15px;
+
+}
+
+
+
+.about-house-duties li {
+
+    padding-left: 2px;
+
+    color: #111111;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+
+}
+
+
+
+/*====================================================*
+HOUSE GRID
+====================================================*/
+
+.about-house-grid {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    grid-template-rows:
+        auto auto;
+
+    column-gap: 100px;
+
+    row-gap: 25px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+HOUSE CARD
+====================================================*/
+
+.about-house-card {
+
+    width: 100%;
+
+    min-height: 125px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+HOUSE CIRCLE
+====================================================*/
+
+.about-house-circle {
+
+    width: 46px;
+
+    height: 46px;
+
+    margin-bottom: 16px;
+
+    border-radius: 50%;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+KIRTI
+====================================================*/
+
+.about-house-kirti .about-house-circle {
+
+    background: #d91f26;
+
+}
+
+
+
+.about-house-kirti h3 {
+
+    color: #d91f26;
+
+}
+
+
+
+/*====================================================*
+PRAGATI
+====================================================*/
+
+.about-house-pragati .about-house-circle {
+
+    background: #1475e8;
+
+}
+
+
+
+.about-house-pragati h3 {
+
+    color: #1475e8;
+
+}
+
+
+
+/*====================================================*
+SMRITI
+====================================================*/
+
+.about-house-smriti .about-house-circle {
+
+    background: #5ccc70;
+
+}
+
+
+
+.about-house-smriti h3 {
+
+    color: #5ccc70;
+
+}
+
+
+
+/*====================================================*
+JAGRUTI
+====================================================*/
+
+.about-house-jagruti .about-house-circle {
+
+    background: #ffd200;
+
+}
+
+
+
+.about-house-jagruti h3 {
+
+    color: #dca900;
+
+}
+
+
+
+/*====================================================*
+HOUSE TITLE
+====================================================*/
+
+.about-house-card h3 {
+
+    margin:
+        0 0 14px;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+
+/*====================================================*
+HOUSE DESCRIPTION
+====================================================*/
+
+.about-house-card p {
+
+    margin: 0;
+
+    color: #111111;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 23px;
+
+    font-weight: 400;
+
+    line-height: 1.4;
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .about-house-system {
+
+        padding:
+            60px 30px 70px;
+
+    }
+
+
+    .about-house-system-container {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0 auto;
+
+    }
+
+
+    .about-house-introduction p,
+    .about-house-duties li {
+
+        font-size: 16px;
+
+    }
+
+
+    .about-house-grid {
+
+        column-gap: 50px;
+
+    }
+
+
+    .about-house-card h3 {
+
+        font-size: 27px;
+
+    }
+
+
+    .about-house-card p {
+
+        font-size: 20px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .about-house-system {
+
+        padding:
+            50px 20px 60px;
+
+    }
+
+
+    .about-house-system-container {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0 auto;
+
+    }
+
+
+    .about-house-heading {
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .about-house-heading h2 {
+
+        font-size: 22px;
+
+    }
+
+
+    .about-house-introduction {
+
+        margin-bottom: 20px;
+
+    }
+
+
+    .about-house-introduction p {
+
+        font-size: 14px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .about-house-duties ol {
+
+        margin-left: 18px;
+
+        padding-left: 10px;
+
+    }
+
+
+    .about-house-duties li {
+
+        font-size: 14px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .about-house-grid {
+
+        margin-top: 30px;
+
+        grid-template-columns:
+            1fr 1fr;
+
+        column-gap: 25px;
+
+        row-gap: 35px;
+
+    }
+
+
+    .about-house-card {
+
+        min-height: 115px;
+
+    }
+
+
+    .about-house-circle {
+
+        width: 42px;
+
+        height: 42px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .about-house-card h3 {
+
+        font-size: 23px;
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .about-house-card p {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .about-house-system {
+
+        padding:
+            45px 16px 55px;
+
+    }
+
+
+    .about-house-system-container {
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+
+    .about-house-heading h2 {
+
+        font-size: 20px;
+
+    }
+
+
+    .about-house-introduction p {
+
+        font-size: 13px;
+
+    }
+
+
+    .about-house-duties li {
+
+        font-size: 13px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .about-house-grid {
+
+        column-gap: 15px;
+
+        row-gap: 30px;
+
+    }
+
+
+    .about-house-circle {
+
+        width: 38px;
+
+        height: 38px;
+
+    }
+
+
+    .about-house-card h3 {
+
+        font-size: 20px;
+
+    }
+
+
+    .about-house-card p {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .about-house-system {
+
+        padding:
+            40px 14px 50px;
+
+    }
+
+
+    .about-house-system-container {
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+
+    .about-house-introduction p {
+
+        font-size: 12px;
+
+    }
+
+
+    .about-house-duties li {
+
+        font-size: 12px;
+
+    }
+
+
+    .about-house-grid {
+
+        column-gap: 10px;
+
+    }
+
+
+    .about-house-card h3 {
+
+        font-size: 18px;
+
+    }
+
+
+    .about-house-card p {
+
+        font-size: 13px;
+
+    }
+
+}

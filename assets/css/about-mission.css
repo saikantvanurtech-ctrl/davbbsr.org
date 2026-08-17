@@ -1,0 +1,581 @@
+/*====================================================*
+ABOUT MISSION & VISION
+====================================================*/
+
+.about-mission-vision {
+
+    width: 100%;
+
+    padding:
+        25px 0 85px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+/*====================================================*
+MAIN CONTAINER
+====================================================*/
+
+.about-mission-vision-container {
+
+    width: 100%;
+
+    max-width: 1140px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    column-gap: 45px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+MISSION COLUMN
+====================================================*/
+
+.about-mission-column {
+
+    width: 100%;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+MISSION ICON
+====================================================*/
+
+.about-mission-icon {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin:
+        0 auto 18px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #d91f26;
+
+    color: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+.about-mission-icon i {
+
+    font-size: 50px;
+
+}
+
+
+
+/*====================================================*
+MISSION TITLE
+====================================================*/
+
+.about-mission-column h2 {
+
+    margin:
+        0 0 28px;
+
+    color: #000000;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+
+/*====================================================*
+MISSION TEXT
+====================================================*/
+
+.about-mission-column p {
+
+    margin: 0;
+
+    color: #111111;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.65;
+
+}
+
+
+
+/*====================================================*
+CENTER IMAGE
+====================================================*/
+
+.about-mission-image {
+
+    width: 100%;
+
+    height: 350px;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+
+}
+
+
+
+.about-mission-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+}
+
+
+
+/*====================================================*
+VISION COLUMN
+====================================================*/
+
+.about-vision-column {
+
+    width: 100%;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+VISION ICON
+====================================================*/
+
+.about-vision-icon {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin:
+        0 auto 18px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #d91f26;
+
+    color: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+.about-vision-icon i {
+
+    font-size: 50px;
+
+}
+
+
+
+/*====================================================*
+VISION TITLE
+====================================================*/
+
+.about-vision-column h2 {
+
+    margin:
+        0 0 16px;
+
+    color: #000000;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+
+/*====================================================*
+VISION TEXT
+====================================================*/
+
+.about-vision-column p {
+
+    margin: 0;
+
+    color: #111111;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.65;
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .about-mission-vision {
+
+        padding:
+            70px 30px 75px;
+
+    }
+
+
+    .about-mission-vision-container {
+
+        max-width: 100%;
+
+        column-gap: 30px;
+
+    }
+
+
+    .about-mission-image {
+
+        height: 320px;
+
+    }
+
+
+    .about-mission-column h2,
+    .about-vision-column h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .about-mission-column p,
+    .about-vision-column p {
+
+        font-size: 15px;
+
+    }
+
+
+    .about-mission-icon,
+    .about-vision-icon {
+
+        width: 85px;
+
+        height: 85px;
+
+    }
+
+
+    .about-mission-icon i,
+    .about-vision-icon i {
+
+        font-size: 46px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .about-mission-vision {
+
+        padding:
+            55px 20px 65px;
+
+    }
+
+
+    .about-mission-vision-container {
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 50px;
+
+        width: 100%;
+
+    }
+
+
+
+    /*----------------------------------------------
+    MISSION
+    ----------------------------------------------*/
+
+    .about-mission-column {
+
+        width: 100%;
+
+        order: 1;
+
+    }
+
+
+
+    /*----------------------------------------------
+    IMAGE
+    ----------------------------------------------*/
+
+    .about-mission-image {
+
+        width: 100%;
+
+        height: 300px;
+
+        order: 2;
+
+    }
+
+
+
+    /*----------------------------------------------
+    VISION
+    ----------------------------------------------*/
+
+    .about-vision-column {
+
+        order: 3;
+
+    }
+
+
+    .about-mission-icon,
+    .about-vision-icon {
+
+        width: 90px;
+
+        height: 90px;
+
+        margin-bottom: 18px;
+
+    }
+
+
+    .about-mission-icon i,
+    .about-vision-icon i {
+
+        font-size: 46px;
+
+    }
+
+
+    .about-mission-column h2,
+    .about-vision-column h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .about-mission-column p,
+    .about-vision-column p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .about-mission-vision {
+
+        padding:
+            45px 16px 55px;
+
+    }
+
+
+    .about-mission-vision-container {
+
+        gap: 40px;
+
+    }
+
+
+    .about-mission-image {
+
+        height: 250px;
+
+    }
+
+
+    .about-mission-icon,
+    .about-vision-icon {
+
+        width: 82px;
+
+        height: 82px;
+
+    }
+
+
+    .about-mission-icon i,
+    .about-vision-icon i {
+
+        font-size: 42px;
+
+    }
+
+
+    .about-mission-column h2,
+    .about-vision-column h2 {
+
+        font-size: 21px;
+
+    }
+
+
+    .about-mission-column p,
+    .about-vision-column p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .about-mission-vision {
+
+        padding:
+            40px 14px 50px;
+
+    }
+
+
+    .about-mission-image {
+
+        height: 230px;
+
+    }
+
+
+    .about-mission-icon,
+    .about-vision-icon {
+
+        width: 78px;
+
+        height: 78px;
+
+    }
+
+
+    .about-mission-icon i,
+    .about-vision-icon i {
+
+        font-size: 38px;
+
+    }
+
+
+    .about-mission-column h2,
+    .about-vision-column h2 {
+
+        font-size: 20px;
+
+    }
+
+
+    .about-mission-column p,
+    .about-vision-column p {
+
+        font-size: 12px;
+
+    }
+
+}

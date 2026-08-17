@@ -1,0 +1,324 @@
+/*====================================================*
+GALLERY SECTION
+====================================================*/
+
+.gallery-section {
+
+    width: 100%;
+
+    padding:
+        70px 0 10px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+GALLERY CONTAINER
+====================================================*/
+
+.gallery-container {
+
+    width: 100%;
+
+    max-width: 1580px;
+
+    margin: 0 auto;
+
+    padding:
+        0 30px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+GALLERY GRID
+====================================================*/
+
+.gallery-grid {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+GALLERY ITEM
+====================================================*/
+
+.gallery-item {
+
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio:
+        1.38 / 1;
+
+    overflow: hidden;
+
+    background: #eeeeee;
+
+    border:
+        1px solid #dddddd;
+
+    padding:
+        4px;
+
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+}
+
+
+
+/*====================================================*
+GALLERY IMAGE
+====================================================*/
+
+.gallery-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease;
+
+}
+
+
+
+/*====================================================*
+IMAGE HOVER
+====================================================*/
+
+.gallery-item:hover img {
+
+    transform:
+        scale(1.05);
+
+}
+
+
+
+/*====================================================*
+IMAGE OVERLAY
+====================================================*/
+
+.gallery-item::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 4px;
+
+    background:
+        rgba(0, 0, 0, 0);
+
+    transition:
+        background 0.4s ease;
+
+    pointer-events: none;
+
+}
+
+
+
+/*====================================================*
+HOVER OVERLAY
+====================================================*/
+
+.gallery-item:hover::after {
+
+    background:
+        rgba(217, 31, 38, 0.08);
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .gallery-container {
+
+        padding:
+            0 25px;
+
+    }
+
+
+    .gallery-grid {
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .gallery-section {
+
+        padding:
+            50px 0 60px;
+
+    }
+
+
+    .gallery-container {
+
+        padding:
+            0 20px;
+
+    }
+
+
+    .gallery-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+
+    .gallery-item {
+
+        aspect-ratio:
+            1.25 / 1;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .gallery-section {
+
+        padding:
+            40px 0 50px;
+
+    }
+
+
+    .gallery-container {
+
+        padding:
+            0 15px;
+
+    }
+
+
+    .gallery-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+
+    }
+
+
+    .gallery-item {
+
+        padding:
+            3px;
+
+        aspect-ratio:
+            1.15 / 1;
+
+    }
+
+
+    .gallery-item::after {
+
+        inset:
+            3px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .gallery-container {
+
+        padding:
+            0 10px;
+
+    }
+
+
+    .gallery-grid {
+
+        gap: 6px;
+
+    }
+
+
+    .gallery-item {
+
+        padding:
+            2px;
+
+    }
+
+
+    .gallery-item::after {
+
+        inset:
+            2px;
+
+    }
+
+}
